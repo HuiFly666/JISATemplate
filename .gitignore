@@ -1,0 +1,40 @@
+# =========================
+# LaTeX build artifacts
+# =========================
+/build/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+
+# =========================
+# LaTeX temp files
+# =========================
+*.tmp
+*.bak
+*.swp
+*.swo
+*.swn
+
+# =========================
+# Editor / OS noise
+# =========================
+.DS_Store
+.idea/
+.vscode/
+
+# =========================
+# Vim / Neovim
+# =========================
+.Session.vim
+
